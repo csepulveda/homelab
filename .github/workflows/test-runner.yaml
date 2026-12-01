@@ -1,6 +1,14 @@
 name: Install/Upgrade ArgoCD
 run-name: ${{ github.actor }} Install/Upgrade ArgoCD
-on: [push]
+# Corre en el runner del cluster (arc-runner-set, con acceso cluster-wide): solo en push a main.
+# Nunca en otras ramas ni en pull_request, para que código que no está en main no llegue al cluster.
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
 jobs:
   install-argocd:
     runs-on: arc-runner-set
