@@ -1,6 +1,6 @@
 dependencies:
 - name: trivy-operator
   repository: https://aquasecurity.github.io/helm-charts/
-  version: 0.38.1
-digest: sha256:fa7b8331cf138018213f7655c3827776e384270f63e42f212e8515094c1fbaaa
-generated: "2026-10-31T00:28:19.044737607Z"
+  version: 0.39.0
+digest: sha256:b03bd47ae707dafba0c19a02fc252d127b66f4696fa2b6fcc3026533ee67511d
+generated: "2026-12-08T00:27:25.685915966Z"
